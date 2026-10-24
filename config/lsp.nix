@@ -52,6 +52,12 @@
       };
     };
     servers = {
+      tinymist = {
+        enable = true;
+        settings = {
+          exportPdf = "onSave"; # Options: never, onSave, onType
+        };
+      };
       arduino_language_server.enable = true;
       html = {
         enable = true;
@@ -93,9 +99,11 @@
           "latex"
           "markdown"
           "tex"
+          "typst"
+          "typ"
         ];
         settings = {
-          language = "en-US";
+          language = "de-DE";
           enabled = [
             "bibtex"
             "context"
@@ -113,6 +121,8 @@
             "csharp"
             "shellscript"
             "tex"
+            "typst"
+            "typ"
           ];
           checkFrequency = "save";
           completionEnabled = false;
