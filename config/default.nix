@@ -36,7 +36,11 @@
     #  };
     #};
     nvim-autopairs.enable = true;
-    rainbow-delimiters.enable = true;
+    rainbow-delimiters = {
+      enable = true;
+      # upstream ocaml query references node types missing from the nixpkgs grammar
+      settings.blacklist = [ "ocaml" "ocaml_interface" ];
+    };
     treesitter.enable = true;
     treesitter-textobjects.enable = true;
     telescope = {
