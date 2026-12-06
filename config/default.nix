@@ -13,6 +13,8 @@
     ./snippets.nix
     ./lspsaga.nix
     ./dap.nix
+    ./octo.nix
+    ./neo-tree.nix
     #./lsp-csharp.nix
     #./mason.nix
   ];
@@ -23,15 +25,8 @@
     ansiesc.enable = true;
     lualine.enable = true;
     neogen.enable = true;
-    chadtree = {
-      enable = true;
-      settings = {
-        xdg = true;
-      };
-    };
     web-devicons.enable = true;
     lazygit.enable = true;
-    octo.enable = true;
     indent-o-matic.enable = true;
     indent-blankline.enable = true;
     #noice = {

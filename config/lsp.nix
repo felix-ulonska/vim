@@ -89,6 +89,9 @@
           enableRoslynAnalyzers = true;
         };
       };
+      ocamllsp = {
+        enable = true;
+      };
       ltex = {
         enable = true;
         filetypes = [
